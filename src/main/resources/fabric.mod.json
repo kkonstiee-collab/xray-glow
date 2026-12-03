@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkoreglow",
+  "version": "${version}",
+  "name": "Chunk Ore Glow",
+  "description": "Makes ores in your current chunk glow with the vanilla glowing outline. Toggle with a keybind. Also plays a satisfying sound when mining ores (toggleable).",
+  "authors": [
+    "Grok"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/chunkoreglow/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.chunkoreglow.client.ChunkOreGlowClient"
+    ]
+  },
+  "mixins": [
+    "chunkoreglow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
